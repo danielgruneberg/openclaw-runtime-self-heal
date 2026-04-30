@@ -1,0 +1,24 @@
+{
+  "name": "openclaw-runtime-self-heal",
+  "version": "0.1.0",
+  "description": "Small self-healing guardrail for OpenClaw runtime dependency and vector-memory issues.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "openclaw-runtime-self-heal": "bin/openclaw-runtime-self-heal.mjs"
+  },
+  "scripts": {
+    "check": "node test/smoke.mjs && sh scripts/check-no-personal-data.sh",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "install.mjs",
+    "uninstall.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
